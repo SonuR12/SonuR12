@@ -1,33 +1,27 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=180&section=header&text=Sonu%20Rai&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Java%20Developer%20%7C%20Full%20Stack%20Engineer%20%7C%20Product%20Builder&descAlignY=56&descSize=16&descColor=c7d2fe" width="100%"/>
+
+<img src="./assets/hero-3d.svg" width="100%" alt="Sonu Rai: Java Developer, Full Stack Engineer, Product Builder"/>
+
+<a href="https://github.com/SonuR12"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Build+fast.+Learn+faster.;Ship+with+confidence.;Java+%7C+Next.js+%7C+AI+Products;Open+to+full-time%2C+internship+%26+freelance" alt="Build fast. Learn faster. Ship with confidence."/></a>
+
+<a href="https://sonurai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sonu-rai-r12/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sonurai7011@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
 </div>
 
-<br/>
-
-<div align="center">
-  <a href="https://sonurai.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sonu-rai-r12/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:sonurai7011@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/SonuR12" target="_blank"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
-
-<br/>
-
-
----
-
-## About Me
+## 👨‍💻 About Me
 
 ```java
 public class SonuRai extends Developer {
 
-    final String  degree   = "B.Tech CSE @ GGSIPU";
-    final String  location = "India";
-    final String[] core    = { "Java", "DSA", "OOP", "System Design" };
-    final String[] web     = { "Next.js", "React", "Node.js", "MongoDB" };
-    final String[] ai      = { "OpenAI API", "Gemini API", "Groq" };
-    final String[] devops  = { "Vercel","Linux VPS", "NGINX", "PM2" };
-    final String[] openTo  = { "Full-time", "Internship", "Freelance" };
+    final String   degree   = "B.Tech CSE @ GGSIPU";
+    final String   location = "India";
+    final String[] core     = { "Java", "DSA", "OOP", "System Design" };
+    final String[] web      = { "Next.js", "React", "Node.js", "MongoDB" };
+    final String[] ai       = { "OpenAI API", "Gemini API", "Groq" };
+    final String[] devops   = { "Vercel", "Linux VPS", "NGINX", "PM2" };
+    final String[] openTo   = { "Full-time", "Internship", "Freelance" };
 
     @Override
     public String toString() {
@@ -36,23 +30,7 @@ public class SonuRai extends Developer {
 }
 ```
 
-<br/>
-
-<table align="center" border="0">
-<tr>
-<td>🎯 <strong>Java-first</strong> — OOP, DSA, clean architecture</td>
-<td>🚀 Ships <strong>complete products</strong> — idea → code → deploy</td>
-</tr>
-<tr>
-<td>🤖 AI apps with <strong>OpenAI, Gemini & Groq</strong> in production</td>
-<td>🖥️ Real infra — <strong>VPS, NGINX, PM2</strong>, not just Vercel clicks</td>
-</tr>
-</table>
-
----
-
-<!-- ───────────── STACK ───────────── -->
-## Tech Stack
+## ⚡ Tech Stack
 
 <div align="center">
 
@@ -76,125 +54,60 @@ public class SonuRai extends Developer {
 
 </div>
 
-## Featured Projects
+## 🚀 Featured Projects
 
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
-
-### 🎓 GGSIPU Result &nbsp;⭐
-<a href="https://ipuresult.vercel.app" target="_blank">`Live`</a>
-
-Fast & clean IPU result checker — built for real students.
-
-- Instant result lookup by enrollment number & password
-- Semester-wise marks & SGPA breakdown
-- Rank list — see where you stand among all students
-- Lightweight & easy to use
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
+<h3>🎓 GGSIPU Result ⭐</h3>
+Fast, clean IPU result checker built for real students: instant lookup, semester-wise SGPA and rank list.<br/><br/>
+<code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code> <code>Tailwind</code><br/><br/>
+<a href="https://ipuresult.vercel.app"><b>🔗 Live</b></a>
 </td>
 <td width="50%" valign="top">
-
-### 💰 AI Finance Tracker
-<a href="https://financetracked.vercel.app" target="_blank">`Live`</a>
-
-AI-powered personal finance platform with real-time insights.
-
-- OpenAI spending analysis & anomaly detection
-- NextAuth v5 + OTP email verification
-- 15-language i18n + Three.js 3D auth scene
-
-![Next.js](https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-
+<h3>💰 AI Finance Tracker</h3>
+OpenAI spending analysis and anomaly detection, OTP auth, 15 languages and a Three.js 3D login scene.<br/><br/>
+<code>Next.js 16</code> <code>MongoDB</code> <code>OpenAI</code> <code>NextAuth v5</code><br/><br/>
+<a href="https://financetracked.vercel.app"><b>🔗 Live</b></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🛍️ FutureOfGadgets.in
-<a href="https://futureofgadgets.in" target="_blank">`Live`</a> &nbsp;·&nbsp; <a href="https://github.com/SonuR12/futureofgadgets.in" target="_blank">`Code`</a>
-
-Production eCommerce — real users, real traffic.
-
-- Full admin dashboard & inventory control
-- Core Web Vitals optimized + SEO tuned
-- Linux VPS + NGINX + PM2 + Cloudflare
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
-
+<td valign="top">
+<h3>🛍️ FutureOfGadgets.in</h3>
+Production eCommerce with real users: admin dashboard, inventory, SEO, running on a Linux VPS.<br/><br/>
+<code>Next.js</code> <code>MongoDB</code> <code>Razorpay</code> <code>NGINX</code> <code>PM2</code><br/><br/>
+<a href="https://futureofgadgets.in"><b>🔗 Live</b></a> · <a href="https://github.com/SonuR12/futureofgadgets.in"><b>💻 Code</b></a>
 </td>
-<td width="50%" valign="top">
-
-### 🧠 Mentor Mind
-<a href="https://mentor-mind-app.vercel.app" target="_blank">`Live`</a> &nbsp;·&nbsp; <a href="https://github.com/SonuR12/mentor-mind" target="_blank">`Code`</a>
-
-AI career mentorship platform powered by Gemini.
-
-- Personalized roadmaps via Gemini API
-- Context-aware guidance per user goal
-- Clean, accessible ShadCN UI
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
-
+<td valign="top">
+<h3>🧠 Mentor Mind</h3>
+AI career mentorship with personalized, goal-aware roadmaps powered by Gemini.<br/><br/>
+<code>Next.js</code> <code>MongoDB</code> <code>Gemini</code> <code>shadcn/ui</code><br/><br/>
+<a href="https://mentor-mind-app.vercel.app"><b>🔗 Live</b></a> · <a href="https://github.com/SonuR12/mentor-mind"><b>💻 Code</b></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 👑 Maharani E-Commerce
-<a href="https://maharani-blush.vercel.app" target="_blank">`Live`</a> &nbsp;·&nbsp; <a href="https://github.com/SonuR12/Maharani" target="_blank">`Code`</a>
-
-Full-featured store with integrated payments.
-
-- Stripe & PayPal integration
-- Role-based auth + order history
-- Email notifications + image uploads
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![ShadCN](https://img.shields.io/badge/ShadCN_UI-000?style=flat-square&logo=shadcnui&logoColor=white)
-
+<td valign="top">
+<h3>👑 Maharani E-Commerce</h3>
+Full-featured store with role-based auth, order history, email notifications and image uploads.<br/><br/>
+<code>Next.js</code> <code>Stripe</code> <code>PayPal</code> <code>shadcn/ui</code><br/><br/>
+<a href="https://maharani-blush.vercel.app"><b>🔗 Live</b></a> · <a href="https://github.com/SonuR12/Maharani"><b>💻 Code</b></a>
 </td>
-<td width="50%" valign="top">
-
-### 🎨 Artistly
-<a href="https://eventful-assign.vercel.app" target="_blank">`Live`</a> &nbsp;·&nbsp; <a href="https://github.com/SonuR12/Eventful_Assign" target="_blank">`Code`</a>
-
-Event × Performer marketplace.
-
-- Book singers, DJs, dancers, speakers
-- Artist onboarding & booking management
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
+<td valign="top">
+<h3>🎨 Artistly</h3>
+Event × performer marketplace: book singers, DJs, dancers and speakers, with artist onboarding.<br/><br/>
+<code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code><br/><br/>
+<a href="https://eventful-assign.vercel.app"><b>🔗 Live</b></a> · <a href="https://github.com/SonuR12/Eventful_Assign"><b>💻 Code</b></a>
 </td>
 </tr>
 </table>
 
----
 
-## Currently
+## 🎯 Currently
 
-```text
-📚  Strengthening Java — DSA, OOP, System Design
-🤖  Building AI-powered SaaS products
-⚙️  Deepening CI/CD, DevOps & scalable backend patterns
-🎯  Preparing for high-impact software engineering roles
-```
+- 📚 Strengthening Java: DSA, OOP, System Design
+- 🤖 Building AI-powered SaaS products
+- ⚙️ Deepening CI/CD, DevOps and scalable backend patterns
+- 💼 Preparing for high-impact software engineering roles
 
 ---
 
